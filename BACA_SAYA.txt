@@ -1,0 +1,13 @@
+CARA MENJALANKAN (XAMPP)
+1. Salin folder "sistempakar" ke C:\xampp\htdocs\
+2. Jalankan Apache dan MySQL di XAMPP Control Panel.
+3. Buka http://localhost/phpmyadmin, pilih Import, lalu pilih database.sql.
+4. Buka http://localhost/sistempakar/
+Jika MySQL memakai password, ubah config.php.
+PHP minimal versi 8.0.
+
+ONLINE (hosting)
+Buat database di panel hosting, hapus baris CREATE DATABASE dan USE di database.sql,
+import, lalu isi DB_HOST, DB_NAME, DB_USER, DB_PASS di config.php.
+
+Catatan: mengimpor ulang database.sql menghapus riwayat diagnosa.
