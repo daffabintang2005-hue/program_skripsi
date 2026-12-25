@@ -11,3 +11,8 @@ Buat database di panel hosting, hapus baris CREATE DATABASE dan USE di database.
 import, lalu isi DB_HOST, DB_NAME, DB_USER, DB_PASS di config.php.
 
 Catatan: mengimpor ulang database.sql menghapus riwayat diagnosa.
+
+GITHUB PAGES (versi statis)
+Aktifkan Pages di Settings > Pages, pilih Deploy from a branch, branch main,
+dan folder /(root). index.html menjalankan versi diagnosa statis di browser.
+Versi ini tidak menggunakan PHP/MySQL dan tidak menyimpan riwayat diagnosa.
